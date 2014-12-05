@@ -1,0 +1,1 @@
+Right now, all documentation on using Flaxen is in the [README](https://github.com/scriptorum/flaxen/blob/master/README.md). Eventually I'll move that content over to here. It's also a good idea to look at the source code, most of it's not complicated.
