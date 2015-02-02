@@ -1,1 +1,14 @@
-Right now, all documentation on using Flaxen is in the [README](https://github.com/scriptorum/flaxen/blob/master/README.md). Eventually I'll move that content over to here. It's also a good idea to look at the source code, most of it's not complicated.
+##Home
+Flaxen blends an entity/component system with a Haxe-based game engine, powered by [HaxePunk](https://github.com/HaxePunk/HaxePunk) and [Ash](https://github.com/nadako/Ash-HaXe).
+
+**[[About Flaxen]]**  
+Introducing Flaxen and what it does.
+
+**[[Setup Guide]]**  
+How to install Flaxen and its dependencies.
+
+**[[Getting Started]]**  
+Learn basic concepts and start using Flaxen.
+
+**[[Advanced Topics]]**  
+Everything else is covered here.
