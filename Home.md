@@ -16,8 +16,8 @@ A cookbook for showing basic graphics with entities and components.
 **[[Image Components]]**  
 Additional components you can use to manipulate Image-based HaxePunk entities.
 
-**[[ActionQueue]]**  
-Presents the ActionQueue as a way to process a sequence of events.
+**[[Other Useful Things]]**  
+Presents other useful things. Duh.
 
 ##Undocumented Features
 Well I still got a bunch of features to document.
