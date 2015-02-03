@@ -8,7 +8,11 @@ Introducing Flaxen and what it does.
 How to install Flaxen and its dependencies.
 
 **[[Getting Started]]**  
-Learn basic concepts and start using Flaxen.
+Learn basic concepts: working with the Flaxen object and Ash concepts.
 
-**[[Advanced Topics]]**  
+**[[Basic Game Elements]]**  
+The RenderingSystem explained. A cookbook for implementing basic game elements.
+
+**[[Advanced Manipulations]]**  
 Everything else is covered here.
+
