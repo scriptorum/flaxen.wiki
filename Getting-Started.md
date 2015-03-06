@@ -167,7 +167,7 @@ Systems are processed in the order they are added.
 Build your own systems and nodes to handle game logic. Let's say you wanted to check if any entities have recently died.
 
 ```haxe
-class DeathSystem extends System
+class DeathSystem extends FlaxenSystem
 {
     public function new(f:Flaxen) // Access flaxen through "f"
     { 
