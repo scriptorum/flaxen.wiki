@@ -26,6 +26,8 @@ var f = new Flaxen();
 var e:Entity = f.newSingleton("player");
 ```
 
+*NOTE: All code examples are given as if they are within a subclassed Flaxen. However, in a handler, or in a system, you will need to prefix these calls with `f.` to reach the Flaxen object.*
+
 ###Accessing Ash
 
 The ash [engine](https://github.com/nadako/Ash-HaXe/blob/master/src/ash/core/Engine.hx) contains all your entities and systems. You can access it directly from Flaxen at any time.
