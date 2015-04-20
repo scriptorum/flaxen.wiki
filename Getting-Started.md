@@ -55,13 +55,15 @@ You can retrieve a named entity in a few ways:
 e = getEntity("moon"); // returns entity if found or null
 e = demandEntity("moon"); // returns entity if found or logs error
 e = resolveEntity("moon"); // returns entity, if not found creates it
+ash.getEntity("moon"); // returns entity if found, faster call but NPE if null
 ```
 
-And entities can be removed three ways. Here's two of them. (I didn't feel like typing why the third way is a bad idea, and instead I spent the time typing this.)
+And entities can be removed three ways:
 
 ```haxe
 removeEntity("moon"); // returns true if removed, false if not found
 demandRemoveEntity("moon"); // log error if not found, otherwise remove
+ash.removeEntity(moonEnt); // no confirmation, faster call but NPE if null
 ```
 
 ###Components
