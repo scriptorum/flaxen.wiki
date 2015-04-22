@@ -58,11 +58,13 @@ e = resolveEntity("moon"); // returns entity, if not found creates it
 ash.getEntity("moon"); // returns entity if found, faster call but NPE if null
 ```
 
-And entities can be removed three ways:
+And entities can be removed a few ways:
 
 ```haxe
-removeEntity("moon", false); // returns true if removed, false if not found
-removeEntity("moon"); // returns true if removed, or throws error 
+removeNamedEntity("moon", false); // returns true if removed, false if not found
+removeNamedEntity("moon"); // returns true if removed, or throws error 
+removeEntity(moonEnt, false); // returns true if removed, false if not found
+removeEntity(moonEnt); // returns true if removed, or throws error
 ash.removeEntity(moonEnt); // no confirmation, faster call but NPE if null
 ```
 
