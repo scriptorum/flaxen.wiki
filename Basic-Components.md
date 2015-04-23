@@ -66,7 +66,7 @@ var e:Entity = new Entity()
 
 ###Repeating an Image Over the Screen
 
-In HaxePunk this is a [Backdrop](http://haxepunk.com/documentation/api/com/haxepunk/graphics/Backdrop.html) object that covers the whole screen, tiling the same image. It requires Image and Repeating components. Since Repeating has no data, it is defined as a static singleton component.
+In HaxePunk this is a [Backdrop](http://haxepunk.com/documentation/api/com/haxepunk/graphics/Backdrop.html) object that covers the whole screen, tiling the same image. It requires Image and Repeating components. Since Repeating has no data, it is defined as a static component.
 
 ```haxe
 var e:Entity = newEntity()
@@ -127,7 +127,7 @@ emitter.stopAfterSeconds = 0.3;
 emitter.emitRadiusRand = radius / 10;
 emitter.alphaStart = 0.2;
 
-newSingleton("emitter")
+newEntity("emitter")
 	.add(Position.center())
 	.add(emitter);
 ```
