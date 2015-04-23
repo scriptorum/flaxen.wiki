@@ -12,9 +12,9 @@ You can also make an action queue manually, which is helpful in several cases.
 
 ```haxe
 var aq1 = new ActionQueue()
-    .delay(1.0) // wait 1 second
-    .addCallback(myFunc); // call myFunc after 1 second
-var e = new Entity()
+    .wait(1.0) // wait 1 second
+    .call(myFunc); // call myFunc after 1 second
+var e = newEntity()
     .add(aq1);
 fuction myFunc(): Void
 {
