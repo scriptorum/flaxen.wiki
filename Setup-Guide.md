@@ -27,7 +27,7 @@ If everything installed correctly, you should be able to run the Flaxen demos. T
 cd ~/MyRepos
 git clone https://github.com/scriptorum/flaxen
 cd flaxen
-lime test WobbleDemo.xml flash
+lime test flash
 ```
 
 Or sneak into the flaxen install inside the haxelib folder. You can use `haxelib config` to determine the location of your haxelib folder:
