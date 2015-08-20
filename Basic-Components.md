@@ -57,7 +57,7 @@ Animations can be looped. In this instance, the animation plays forwards and bac
 ```haxe
 var anim = new Animation("2,4-7,9", 30, LoopType.Both);
 anim.destroyEntity = true; // when animation completes
-var e:Entity = new Entity()
+var e:Entity = newEntity()
 	.add(new Image("art/anim.png"))
 	.add(Position.zero())
 	.add(new ImageGrid(50, 50));
@@ -95,7 +95,7 @@ textEntity.add(style);
 Flaxen has its own bitmapped text. This requires an additional Image component, and can also be styled with a TextStyle:
 
 ```haxe
-var e:Entity = new Entity()
+var e:Entity = newEntity()
 	.add(new Image("art/myfont.png"))
 	.add(Size.screen().scale(.8)) // resize to 80% of screen size for no good reason
 	.add(Position.center())
