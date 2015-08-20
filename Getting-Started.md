@@ -33,7 +33,7 @@ var e:Entity = f.newEntity("player");
 The ash [engine](https://github.com/nadako/Ash-HaXe/blob/master/src/ash/core/Engine.hx) contains all your entities and systems. You can access it directly from Flaxen at any time.
 
 ```haxe
-ash.entityAdded.add(myAshEntityAddedHandler); // get notified when an entitiy is added
+ash.entityAdded.add(myAshEntityAddedHandler); // get notified when an entity is added
 ```
 
 ###Entities
@@ -43,7 +43,7 @@ First, you need some entities! You can create a new, named entity with newEntity
 ```haxe
 var e1 = newEntity(); // create new entity with generated name
 var e2 = newEntity("sun"); // creates entity named obj
-var e3 = newEntity("planet#"); // creates an entity with a name that begins with "planet" and ends in a unique digit.
+var e3 = newEntity("planet#"); // creates an entity with a name that begins with "planet" and ends in unique digit(s)
 var e4 = newEntity("me", false); // creates "me" but doesn't add it to Ash automatically
 var e5 = new ash.core.Entity("you"); // creates "you" with the Ash API, not added to Ash yet, NPE if null
 ash.addEntity(e5); // adds this entity to Ash
