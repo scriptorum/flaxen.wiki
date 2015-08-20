@@ -21,7 +21,7 @@ lime setup android
 ```
 
 **Testing the installation**  
-If everything installed correctly, you should be able to run the Flaxen demos. These commands run the WobbleDemo in Flash, but you can change *flash* to  *windows*, *mac*, or whichever platform you'd like to target. To access the demos, you can either clone flaxen into a local folder...
+If everything installed correctly, you should be able to run the Flaxen demos. These commands run the demo in Flash, but you can change *flash* to  *windows*, *mac*, or whichever platform you'd like to target. To access the demos, you can either clone flaxen into a local folder...
 
 ```bash
 cd ~/MyRepos
@@ -34,5 +34,5 @@ Or sneak into the flaxen install inside the haxelib folder. You can use `haxelib
 
 ```bash
 cd /usr/lib/haxe/lib/flaxen
-lime test WobbleDemo.xml flash
+lime test flash
 ```
