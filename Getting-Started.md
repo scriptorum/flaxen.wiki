@@ -83,7 +83,7 @@ e.add(middleAge);
 You can get components from entities a number of ways:
 
 ```haxe
-var c1 = e.get(Hair); // Gets component or returns null
+var c1 = e.get(Hair); // Gets component or returns null (or throws error if e is null)
 var c2 = getComponent("eric", BadBack); // Find entity and component therein, or return null
 var c3 = demandComponent("eric", Age); // Find entity and component therein, or throw error 
 ```
